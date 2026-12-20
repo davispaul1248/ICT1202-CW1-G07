@@ -1,0 +1,26 @@
+REQUIREMENTS INCLUDE;
+1. The system must accept the passengers destination zone code
+2. it must determine applicable fare based on the zone
+3. it should ask whether passenger has a valid student id
+4. it must apply appropriate discount to eligible passengers
+5. it must calculate the final amount payable based on that above
+6. now it must display in an orderly way the calculated fare
+7. The system must also handle invalid destination zone codes
+
+INPUT REQUIRED;
+Destination zone code
+Student ID (valid or invalid)
+
+PROCESSING REQUIREMENTS;
+The sytem should;
+-validate the destination zone
+-identify the corresponding flat fare
+-determine whether the passanger qualifies for a student discount
+-Calculate the final fare
+
+OUTPUT REQUIREMENTS;
+The system should display;
+-Selected destination zone
+-original fare
+-Discount applied, where applicable
+-final amount payable
