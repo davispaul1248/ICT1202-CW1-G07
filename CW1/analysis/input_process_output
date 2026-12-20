@@ -1,0 +1,28 @@
+INPUT
+The system receives the following from the user;
+-Destination Zone code
+-Student identification status-This indicates whether the passenger has a valid student ID
+
+PROCESS
+The system should perform the following operations;
+1.Accept the destination zone code
+2.Validate the entered zone code
+3.Determine the corresponding fare
+4.Ask whether the passanger has a valid student ID
+5.Check whether the passanger qualifies for a discount
+6.Calculate the discount amount where applicable
+7.Subtract the discount from the original fare to obtain the final fare
+
+OUTPUT
+The system displays the following information;
+1.The selected destination zone
+2.The original transort fare
+3.The discount amount where applicable
+4.The final amount payable by the passanger
+5.An error message if an invalid destination zone is entered
+
+Note:
+For passangers who qualify for a discount;
+  Finalfare = Original fare - discount
+For passengers who dont qualify
+  Final fare = original fare
