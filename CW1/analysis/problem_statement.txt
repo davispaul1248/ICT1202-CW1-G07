@@ -1,0 +1,12 @@
+PROJECT TITLE: BODA BODA FARE CALCULATOR
+
+PROBLEM
+The chairperson requires a program that calculates boda-boda fares according to predefined destination zone codes and applies discounts to passengers who present valid student IDs
+
+WHAT WE ARE GOING TO DO
+The solution for this we are going to build a fare calculator using C programming language
+the system will accept a;
+-passenger's destination zone
+-student ID
+-calculate the matching fare
+-Display the final amount payable
