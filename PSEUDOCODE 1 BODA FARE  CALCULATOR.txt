@@ -1,0 +1,62 @@
+PSEUDOCODE 1: FARE CALCULATION PROGRAM
+
+BEGIN
+
+    SET constants (see Pseudocode 2)
+
+    // Step 1: Input zone
+    DISPLAY zone menu:
+        1 = Town centre
+        2 = Inner suburbs
+        3 = Outer suburbs
+        4 = Out of town
+    DISPLAY "Enter destination zone code: "
+    READ zone
+
+    // Step 2: Validate zone
+    IF zone is not 1, 2, 3 or 4 THEN
+        DISPLAY "Error: invalid destination zone code"
+        STOP (no receipt)
+    END IF
+
+    // Step 3: Input student ID
+    DISPLAY "Student ID shown? (1 = Yes, 0 = No): "
+    READ student_id
+
+    // Step 4: Validate student ID
+    IF student_id is not 1 AND student_id is not 0 THEN
+        DISPLAY "Error: invalid student ID input"
+        STOP (no receipt)
+    END IF
+
+    // Step 5: Select fare
+    IF zone = 1 THEN
+        SET fare = FARE_TOWN
+        SET zone_name = "Town centre"
+    ELSE IF zone = 2 THEN
+        SET fare = FARE_INNER
+        SET zone_name = "Inner suburbs"
+    ELSE IF zone = 3 THEN
+        SET fare = FARE_OUTER
+        SET zone_name = "Outer suburbs"
+    ELSE
+        SET fare = FARE_OUT
+        SET zone_name = "Out of town"
+    END IF
+
+    // Step 6: Calculate
+    IF student_id = 1 THEN
+        SET discount = fare * DISCOUNT_PERCENT / 100
+    ELSE
+        SET discount = 0
+    END IF
+    SET amount_payable = fare - discount
+
+    // Step 7: Output receipt
+    DISPLAY "----- RECEIPT -----"
+    DISPLAY "Zone           : " zone_name
+    DISPLAY "Original fare  : " fare " UGX"
+    DISPLAY "Discount       : " discount " UGX"
+    DISPLAY "Amount payable : " amount_payable " UGX"
+
+END
