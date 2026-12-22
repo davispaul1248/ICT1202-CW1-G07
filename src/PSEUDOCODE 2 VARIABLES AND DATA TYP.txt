@@ -1,0 +1,32 @@
+PSEUDOCODE 2: VARIABLES AND DATA TYPES
+
+BEGIN
+
+    // CONSTANTS (defined once at the top of the program)
+    DEFINE FARE_TOWN        = 2000    // int, zone 1 Town centre (UGX)
+    DEFINE FARE_INNER       = 3500    // int, zone 2 Inner suburbs (UGX)
+    DEFINE FARE_OUTER       = 5000    // int, zone 3 Outer suburbs (UGX)
+    DEFINE FARE_OUT         = 8000    // int, zone 4 Out of town (UGX)
+    DEFINE DISCOUNT_PERCENT = 20      // int, student discount rate (%)
+
+    // VARIABLES
+    DECLARE zone           AS int            // Input:   destination zone code (valid: 1 to 4)
+    DECLARE student_id     AS int            // Input:   student ID shown (1 = Yes, 0 = No)
+    DECLARE fare           AS int            // Process: zone fare chosen from zone code (UGX)
+    DECLARE discount       AS int            // Process: discount amount (0 if no student ID)
+    DECLARE amount_payable AS int            // Output:  fare - discount (UGX)
+    DECLARE zone_name      AS const char *   // Output:  zone text, e.g. "Town centre"
+
+    // WHY THESE DATA TYPES
+    // 1. int is used for every number, because the zone code, the student ID
+    //    answer and all UGX amounts are whole numbers.
+    // 2. No float or double is needed. With the fares used,
+    //    fare * DISCOUNT_PERCENT / 100 always gives a whole number.
+    // 3. Multiply before dividing (fare * 20 / 100) so integer division
+    //    does not lose value.
+    // 4. const char * holds the zone name text for the receipt.
+    // 5. Constants use #define so fares and the discount rate are changed
+    //    in one place only, and no magic numbers appear in the code.
+    // 6. The format specifier for reading and printing each int is %d.
+
+END
