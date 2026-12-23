@@ -21,6 +21,7 @@ int main()
     int fare;
     int discount;
     int amountToPay;
+    const char *zone_name;
 
     /* Display program information */
     printf("====================================\n");
@@ -53,5 +54,33 @@ int main()
     {
         printf("Rejected: Student ID shown must be 1 or 0. No slip is printed.\n");
         return 1;
+    }
+    
+        /* Validate student ID */
+    if (studentID != 1 && studentID != 0)
+    {
+        printf("Rejected: Student ID shown must be 1 or 0. No slip is printed.\n");
+        return 1;
+    }
+        /*Select fare */
+    if (zone == 1)
+    {
+        fare = ZONE1_FARE;
+        zone_name = "Town centre";
+    }
+    else if (zone == 2)
+    {
+        fare = ZONE2_FARE;
+        zone_name = "Inner suburbs";
+    }
+    else if (zone == 3)
+    {
+        fare = ZONE3_FARE;
+        zone_name = "Outer suburbs";
+    }
+    else
+    {
+        fare = ZONE4_FARE;
+        zone_name = "Out of town";
     }
 }
