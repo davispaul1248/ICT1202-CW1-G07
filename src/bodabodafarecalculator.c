@@ -6,7 +6,7 @@
 #define ZONE3_FARE        5000
 #define ZONE4_FARE        8000
 
-#define STUDENT_DISCOUNT  0.20
+#define STUDENT_DISCOUNT  20
 
 /* Named constants: validation limits and answers */
 #define MIN_ZONE          1
@@ -55,7 +55,7 @@ int main()
         printf("Rejected: Student ID shown must be 1 or 0. No slip is printed.\n");
         return 1;
     }
-    
+
         /* Validate student ID */
     if (studentID != 1 && studentID != 0)
     {
@@ -83,4 +83,34 @@ int main()
         fare = ZONE4_FARE;
         zone_name = "Out of town";
     }
+ /*Calculate student discount */
+  if (studentID == STUDENT_YES)
+  {
+      discount = fare * STUDENT_DISCOUNT / 100;
+  }
+  else
+  {
+      discount= 0;
+  }
+   /* Calculate amount payable */
+   amountToPay = fare - discount;
+
+   /*Display fare receipt*/
+   printf("\n====================\n");
+   printf("           FARE RECEIPT\n");
+   printf("=======================\n");
+   printf("Destination zone: %d - %s\n", zone, zone_name);
+   printf("Original fare:  UGX %d\n", fare);
+   printf("Student ID shown: %s\n",
+          studentID == STUDENT_YES ? "Yes" : "No");
+   printf("Discount:       UGX %d\n", discount);
+   printf("Amount payable: UGX %d\n", amountToPay);
+   printf("========================\n");
+
+   return 0;
 }
+
+
+
+
+
