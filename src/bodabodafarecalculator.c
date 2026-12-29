@@ -99,12 +99,12 @@ int main()
    printf("    FARE RECEIPT\n");
    printf("==========================================\n");
    printf("Destination zone: %d - %s\n", zone, zone_name);
-   printf("Original fare:  UGX %d\n", fare);
+   printf("Original fare:    UGX %d\n", fare);
    printf("Student ID shown: %s\n",
           studentID == STUDENT_YES ? "Yes" : "No");
-   printf("Discount:       UGX %d\n", discount);
-   printf("Amount payable: UGX %d\n", amountToPay);
-
+   printf("Discount:         UGX %d\n", discount);
+   printf("Amount payable:   UGX %d\n", amountToPay);
+    
    return 0;
 }
 
