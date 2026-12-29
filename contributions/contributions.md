@@ -1,17 +1,16 @@
 # Contributions (Group 7)
 
-Fill in truthfully before submitting.
-
- Name                  Registration number     What I did  
-1 NINSIIMA DIANA       VU-BSF-2607-3592-DAY    CODER
-2. MWANDHA DAVIS PAUL  VU-BSF-2607-1253-DAY    Repository Manager
-3. YOUSRA ABDALLA OMER VU-BIT-2607-5417-DAY    Coding
-4. KAGABANE PEACE      VU-BIT-2607-3114-DAY    Problem Analyst
-5. SSENYONDO KITH      VU-BAV-2603-0193-DAY    FLOWCHART
-6. KIYIMBA SOLOMON     VU-BCS-2607-2222-DAY    Problem Analyst
-7. AMUTUHAIRE CLINTON  VU-BSF-2607-2112-DAY    Pseudocode
-8. SSEMANDA ABDULLATIF VU-BBC-2607-2031-DAY    Coding
-9. KIGULA YUSUF SEMANDA VU-BSF-2607-1457-DAY   Pseudocode 1
-10. ABAASA AMBROSE      VU-BSF-2607-1384-DAY   Testing  
-11. SSEBULIBA HAMZA     VU-DIT-2607-0787-DAY   DOCUMENTATIONS AND TESTING
-12. Kubakurungi benon   VU-BCD-2607-1387-DAY   flowchart
+| No. | Name | Reg. number | Role |
+|-----|------|-------------|------|
+| 1 | Mwandha Davis Paul | VU-BSF-2607-1253-DAY | Group leader and repository manager |
+| 2 | Kagabane Peace | VU-BIT-2607-3114-DAY | Problem analyst |
+| 3 | Kiyimba Solomon | VU-BCS-2607-2222-DAY | Problem analyst |
+| 4 | Amutuhaire Clinton | VU-BSF-2607-2112-DAY | Pseudocode writer |
+| 5 | Kigula Yusuf Semanda | VU-BSF-2607-1457-DAY | Pseudocode writer |
+| 6 | Ssenyondo Kith | VU-BAV-2603-0193-DAY | Flowchart designer |
+| 7 | Kubakurungi Benon | VU-BCD-2607-1387-DAY | Flowchart designer |
+| 8 | Ninsiima Diana | VU-BSF-2607-3592-DAY | Coder |
+| 9 | Yousra Abdalla Omer | VU-BIT-2607-5417-DAY | Coder |
+| 10 | Ssemanda Abdullatif | VU-BBC-2607-2031-DAY | Coder |
+| 11 | Abaasa Ambrose | VU-BSF-2607-1384-DAY | Tester and documenter |
+| 12 | Ssebuliba Hamza | VU-DIT-2607-0787-DAY | Tester and documenter |
