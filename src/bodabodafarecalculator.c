@@ -24,18 +24,17 @@ int main()
     const char *zone_name;
 
     /* Display program information */
-    printf("====================================\n");
+    printf("==========================================\n");
     printf("      BODA-BODA FARE CALCULATOR\n");
-    printf("====================================\n");
+    printf("==========================================\n");
     printf("Client: Chairperson of a Boda-Boda Stage\n");
     printf("Group Number: 7\n");
-    printf("====================================\n");
 
     /* Ask for destination zone code */
     printf("\nEnter destination zone code (1-4): ");
 
-    if (scanf("%d", &zone) != 1)
-    {
+    int ch;
+    if (scanf("%d", &zone) != 1 || ((ch = getchar()) != '\n' && ch != EOF))    {
         printf("Rejected: Destination zone code must be 1, 2, 3 or 4. No slip is printed.\n");
         return 1;
     }
@@ -50,7 +49,7 @@ int main()
     /* Ask whether student ID is shown */
     printf("Is student ID shown? (1 = Yes, 0 = No): ");
 
-    if (scanf("%d", &studentID) != 1)
+    if (scanf("%d", &studentID) != 1 || ((ch = getchar()) != '\n' && ch != EOF))
     {
         printf("Rejected: Student ID shown must be 1 or 0. No slip is printed.\n");
         return 1;
@@ -96,16 +95,15 @@ int main()
    amountToPay = fare - discount;
 
    /*Display fare receipt*/
-   printf("\n====================\n");
-   printf("           FARE RECEIPT\n");
-   printf("=======================\n");
+   printf("\n==========================================\n");
+   printf("    FARE RECEIPT\n");
+   printf("==========================================\n");
    printf("Destination zone: %d - %s\n", zone, zone_name);
    printf("Original fare:  UGX %d\n", fare);
    printf("Student ID shown: %s\n",
           studentID == STUDENT_YES ? "Yes" : "No");
    printf("Discount:       UGX %d\n", discount);
    printf("Amount payable: UGX %d\n", amountToPay);
-   printf("========================\n");
 
    return 0;
 }
