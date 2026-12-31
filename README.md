@@ -26,8 +26,8 @@ MEMBERS AND ROLES
 | 12 | Ssebuliba Hamza | VU-DIT-2607-0787-DAY | Tester and documenter |
 
 OWN EXTENSIONS
-1. <extension 1>
-2. <extension 2>
+1. Zone and fare menu: before asking for the destination zone, the program lists all four zones with their fares. The fares are read from the named constants, so the menu changes if a rate changes.
+2. Discount note: when a student ID is shown, the slip adds a line saying the student discount was applied. No line appears when no student ID is shown.
 
 HOW TO COMPILE AND RUN
 gcc -std=c11 -Wall -Wextra -o fare src/bodabodafarecalculator.c
