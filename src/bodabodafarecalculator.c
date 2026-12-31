@@ -30,6 +30,12 @@ int main()
     printf("Client: Chairperson of a Boda-Boda Stage\n");
     printf("Group Number: 7\n");
 
+    printf("\nZones and fares:\n");
+    printf("  1 - Town centre    UGX %d\n", ZONE1_FARE);
+    printf("  2 - Inner suburbs  UGX %d\n", ZONE2_FARE);
+    printf("  3 - Outer suburbs  UGX %d\n", ZONE3_FARE);
+    printf("  4 - Out of town    UGX %d\n", ZONE4_FARE);
+
     /* Ask for destination zone code */
     printf("\nEnter destination zone code (1-4): ");
 
@@ -104,7 +110,10 @@ int main()
           studentID == STUDENT_YES ? "Yes" : "No");
    printf("Discount:         UGX %d\n", discount);
    printf("Amount payable:   UGX %d\n", amountToPay);
-    
+   if (studentID == STUDENT_YES)
+   {
+       printf("Student discount of %d%% applied.\n", STUDENT_DISCOUNT);
+   }
    return 0;
 }
 
